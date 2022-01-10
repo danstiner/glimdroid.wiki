@@ -7,7 +7,7 @@
 - [ ] channel previews
 - [ ] List live channels on the featured page (maybe just all of them for simplicity)
 - [X] After-sign in redirect to MainActivity from TokenActivity
-- [ ] Stop logging access tokens
+- [X] Stop logging access tokens
 - [ ] Play/pause stream (including disable auto pip)
-- [ ] Chat (start with a webview?)
+- [X] Chat (start with a webview?)
 - [ ] Stop stream when leaving the channel activity
