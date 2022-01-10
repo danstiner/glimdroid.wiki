@@ -2,7 +2,9 @@
 - [ ] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
 - [ ] Background go-live notifications
 - [X] PiP watching layout (make buttons go away)
-- [ ] Show correct name/title/icon on channel activity
+- [X] Show correct name/title on channel activity
+- [ ] Streamer icons
+- [ ] channel previews
 - [ ] List live channels on the featured page (maybe just all of them for simplicity)
 - [X] After-sign in redirect to MainActivity from TokenActivity
 - [ ] Stop logging access tokens
