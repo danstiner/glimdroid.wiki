@@ -4,5 +4,5 @@
 - [X] PiP watching layout (make buttons go away)
 - [ ] Show correct name/title/icon on channel activity
 - [ ] List live channels on the featured page (maybe just all of them for simplicity)
-- [ ] After-sign in redirect to MainActivity from TokenActivity
+- [X] After-sign in redirect to MainActivity from TokenActivity
 - [ ] Stop logging access tokens
