@@ -5,10 +5,12 @@
 - [X] Show correct name/title on channel activity
 - [X] Streamer icons
 - [X] channel previews
-- [ ] List live channels on the featured page (maybe just all of them for simplicity)
+- [X] List live channels on the featured page (maybe just all of them for simplicity)
 - [X] After-sign in redirect to MainActivity from TokenActivity
 - [X] Stop logging access tokens
 - [ ] Play/pause stream (including disable auto pip)
 - [X] Chat (start with a webview?)
 - [X] Stop stream when leaving the channel activity
 - [ ] Support Swipe-to-Refresh
+- [ ] Live updating chat
+- [ ] Sending chat messages
