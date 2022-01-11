@@ -12,5 +12,7 @@
 - [X] Chat (start with a webview?)
 - [X] Stop stream when leaving the channel activity
 - [ ] Support Swipe-to-Refresh
-- [ ] Live updating chat
+- [ ] Live updating chat / viewer count
+- [ ] Start watching (get edge node) via API
+- [ ] Correctly update viewer count while watching
 - [ ] Sending chat messages
