@@ -7,7 +7,7 @@
 
 ### Nice to haves
 
-- [ ] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
+- [X] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
 - [ ] Play/pause stream (including disable auto pip)
 - [ ] Support Swipe-to-Refresh (https://developer.android.com/training/swipe)
 - [ ] Working follow button (when to enable/not
