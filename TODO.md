@@ -1,6 +1,6 @@
 - [X] Keep Janus sessions alive
 - [ ] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
-- [ ] Background go-live notifications
+- [X] Background go-live notifications
 - [X] PiP watching layout (make buttons go away)
 - [X] Show correct name/title on channel activity
 - [ ] Streamer icons
@@ -11,3 +11,4 @@
 - [ ] Play/pause stream (including disable auto pip)
 - [X] Chat (start with a webview?)
 - [ ] Stop stream when leaving the channel activity
+- [ ] Support Swipe-to-Refresh
