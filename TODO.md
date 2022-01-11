@@ -1,7 +1,8 @@
 ### Required for launch
-- [ ] Live updating chat / viewer count
+- [X] Live updating chat
+- [ ] Live updating viewer count / title
 - [ ] Sending chat messages
-- [ ] Start watching (get edge node) via API
+- [X] Start watching (get edge node) via API
 - [ ] Correctly update viewer count while watching
 
 ### Nice to haves
