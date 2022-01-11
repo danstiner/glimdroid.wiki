@@ -1,5 +1,19 @@
-- [X] Keep Janus sessions alive
+### Required for launch
+- [ ] Live updating chat / viewer count
+- [ ] Sending chat messages
+- [ ] Start watching (get edge node) via API
+- [ ] Correctly update viewer count while watching
+
+### Nice to haves
+
 - [ ] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
+- [ ] Play/pause stream (including disable auto pip)
+- [ ] Support Swipe-to-Refresh
+- [ ] Working follow button (when to enable/not
+
+### Done
+
+- [X] Keep Janus sessions alive
 - [X] Background go-live notifications
 - [X] PiP watching layout (make buttons go away)
 - [X] Show correct name/title on channel activity
@@ -8,11 +22,5 @@
 - [X] List live channels on the featured page (maybe just all of them for simplicity)
 - [X] After-sign in redirect to MainActivity from TokenActivity
 - [X] Stop logging access tokens
-- [ ] Play/pause stream (including disable auto pip)
 - [X] Chat (start with a webview?)
 - [X] Stop stream when leaving the channel activity
-- [ ] Support Swipe-to-Refresh
-- [ ] Live updating chat / viewer count
-- [ ] Start watching (get edge node) via API
-- [ ] Correctly update viewer count while watching
-- [ ] Sending chat messages
