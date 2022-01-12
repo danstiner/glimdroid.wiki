@@ -4,6 +4,7 @@
 - [X] Sending chat messages
 - [X] Start watching (get edge node) via API
 - [ ] Correctly update viewer count while watching
+- [ ] Credit font awesome icons (hand holding money, etc)
 
 ### Nice to haves
 
