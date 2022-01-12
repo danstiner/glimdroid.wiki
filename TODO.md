@@ -1,7 +1,7 @@
 ### Required for launch
 - [X] Live updating chat
 - [ ] Live updating viewer count / title
-- [ ] Sending chat messages
+- [X] Sending chat messages
 - [X] Start watching (get edge node) via API
 - [ ] Correctly update viewer count while watching
 
@@ -10,7 +10,7 @@
 - [X] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
 - [ ] Play/pause stream (including disable auto pip)
 - [ ] Support Swipe-to-Refresh (https://developer.android.com/training/swipe)
-- [ ] Working follow button (when to enable/not
+- [ ] Working follow button (when to enable/not)
 
 ### Done
 
