@@ -3,18 +3,19 @@
 - [ ] Live updating viewer count / title
 - [X] Sending chat messages
 - [X] Start watching (get edge node) via API
-- [ ] Correctly update viewer count while watching
+- [ ] Working follow button (or remove it)
+- [ ] Correctly update viewer count while watching (requires fixing absinte graphql integration)
 - [ ] Credit font awesome icons (hand holding money, etc)
 
 ### Nice to haves
 
-- [X] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
 - [ ] Play/pause stream (including disable auto pip)
-- [ ] Support Swipe-to-Refresh (https://developer.android.com/training/swipe)
-- [ ] Working follow button (when to enable/not)
+- [ ] Better post-redirect url by fixing https://github.com/Glimesh/glimesh.tv/blob/main/lib/glimesh/apps/app.ex#L49
 
 ### Done
 
+- [X] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
+- [X] Support Swipe-to-Refresh (https://developer.android.com/training/swipe)
 - [X] Keep Janus sessions alive
 - [X] Background go-live notifications
 - [X] PiP watching layout (make buttons go away)
