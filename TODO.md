@@ -1,19 +1,19 @@
-### Required for launch
-- [X] Live updating chat
-- [ ] Live updating viewer count / title
-- [X] Sending chat messages
-- [X] Start watching (get edge node) via API
-- [ ] Working follow button (or remove it)
-- [ ] Correctly update viewer count while watching (requires fixing absinte graphql integration)
-- [ ] Credit font awesome icons (hand holding money, etc)
-
 ### Nice to haves
 
+- [ ] Correctly update viewer count while watching (requires fixing absinte graphql integration)
+- [ ] Landscape orientation
+- [ ] Stable randomized sort
 - [ ] Play/pause stream (including disable auto pip)
 - [ ] Better post-redirect url by fixing https://github.com/Glimesh/glimesh.tv/blob/main/lib/glimesh/apps/app.ex#L49
 
 ### Done
 
+- [X] Live updating chat
+- [X] Live updating viewer count / title
+- [X] Sending chat messages
+- [X] Start watching (get edge node) via API
+- [X] Working follow button (or remove it)
+- [X] Credit font awesome icons (hand holding money, etc)
 - [X] Adjustable audio (Seems it's tied to call volume by default, which kinda makes sense)
 - [X] Support Swipe-to-Refresh (https://developer.android.com/training/swipe)
 - [X] Keep Janus sessions alive
