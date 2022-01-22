@@ -1,13 +1,14 @@
 ### Nice to haves
 
-- [ ] Correctly update viewer count while watching (requires fixing absinte graphql integration)
+- [ ] Closing PiP view does not stop video immediately
 - [ ] Landscape orientation
-- [ ] Stable randomized sort
 - [ ] Play/pause stream (including disable auto pip)
 - [ ] Better post-redirect url by fixing https://github.com/Glimesh/glimesh.tv/blob/main/lib/glimesh/apps/app.ex#L49
 
 ### Done
 
+- [X] Stable randomized sort
+- [X] Correctly update viewer count while watching (requires fixing absinte graphql integration)
 - [X] Live updating chat
 - [X] Live updating viewer count / title
 - [X] Sending chat messages
