@@ -1,7 +1,7 @@
 ### Nice to haves
 
-- [ ] Closing PiP view does not stop video immediately
-- [ ] Landscape orientation
+- [X] Closing PiP view does not stop video immediately
+- [X] Landscape orientation
 - [ ] Play/pause stream (including disable auto pip)
 - [ ] Better post-redirect url by fixing https://github.com/Glimesh/glimesh.tv/blob/main/lib/glimesh/apps/app.ex#L49
 
